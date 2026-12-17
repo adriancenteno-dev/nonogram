@@ -86,4 +86,4 @@ Program messages are in Catalan. The last two lines mean "Congratulations! You s
 
 ## Author
 
-Adrián Centeno
+Adrián Centeno Castro
